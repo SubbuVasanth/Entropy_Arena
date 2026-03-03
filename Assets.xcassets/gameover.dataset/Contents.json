@@ -1,0 +1,13 @@
+{
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "data" : [
+    {
+      "idiom" : "universal",
+      "filename" : "gameover.mp3",
+      "universal-type-identifier" : "public.mp3"
+    }
+  ]
+}
